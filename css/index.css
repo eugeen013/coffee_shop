@@ -1,0 +1,165 @@
+* {
+	margin: 0;
+	padding: 0;
+	color: black;
+	font-size: 20px;
+	scroll-behavior: smooth;
+}
+
+body {
+	background: url(../img/fon.jpg);
+	background-attachment: fixed;
+
+}
+
+.container {
+	background: tan;
+	width: 80%;
+	padding: 20px;
+	margin: 20px auto;
+	border-radius: 50px;
+}
+
+.menu a {
+	text-decoration: none;
+	padding: 10px 25px;
+	border-radius: 50px;
+	display: inline-block;
+	transition: all 0.5s ease;
+}
+
+.menu a:hover {
+	color: chocolate;
+	box-shadow: 0px 10px 15px #00000088;
+	transform: scale(1.1);
+	
+}
+
+.menu {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+
+}
+
+
+
+.main {
+	background: url(../img/img3.png);
+	background-size: cover;
+	background-position: center;
+	padding: 250px 50px;
+	margin-top: 20px;
+
+}
+
+.main h1 {
+	color: sandybrown;
+	font-size: 45px;
+	margin-top: 20px;
+	padding: 20px 0px;
+
+}
+
+.main a {
+	color: black;
+	font-size: 24px;
+	text-decoration: none;
+	background: sandybrown;
+	padding: 10px 25px;
+	border-radius: 50px;
+	display: inline-block;
+	transition: all 0.5s ease;
+}
+
+.main a:hover {
+	background: chocolate;
+	transform: scale(1.1);
+}
+
+h2 {
+	font-size: 30px;
+	font-weight: bold;
+	text-align: center;
+	border-bottom: 2px solid brown;
+	border-top: 2px solid brown;
+	padding: 10px 10px;
+	margin: 20px 0px;	
+}
+
+.card {
+	background-color: bisque;
+	width: 250px;
+	box-shadow: 0px 0px 10px #00000088;
+	border-radius: 20px;
+	overflow: hidden;
+	margin: 20px;
+}
+
+.card img {
+	width: 250px;
+	height: 250px;
+	object-fit: cover;
+}
+
+.card h3 {
+	text-align: center;
+	padding: 10px;
+}
+
+.card p {
+	text-align: center;
+	padding: 10px;
+}
+
+.cups {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.otz {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+	
+}
+
+.contacts h3 {
+	text-align: center;
+	padding: 10px;
+}
+
+.map {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.ico img {
+	width: 50px;	
+	object-fit: cover;
+	margin-inline: 100PX;
+}
+
+.ico a {
+	color: black;	
+	display: inline-block;
+	transition: all 0.5s ease;
+}
+
+.ico a:hover {	
+	transform: scale(1.1);
+}
+
+.menu2 {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+
+}
